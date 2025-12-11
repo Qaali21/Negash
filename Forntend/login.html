@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - SecureBank</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="image/user-avatar.jpg" alt="SecureBank Logo">
+                <h1>SecureBank</h1>
+            </a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="login.html" class="btn-login">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="login-page">
+        <div class="login-container">
+            <div class="login-logo">
+                <img src="image/log.jpg" alt="Logo">
+            </div>
+            <h2>Welcome Back</h2>
+            <p>Sign in to access your banking dashboard securely.</p>
+            
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="username"><i class="fas fa-user"></i> fullname</label>
+                    <input type="text" id="username" placeholder="Enter your fullname " required>
+                </div>
+                <div class="form-group">
+                    <label for="password"><i class="fas fa-lock"></i> Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="btn-login-form">Login to Dashboard</button>
+            </form>
+            
+            <div class="switch-form">
+                <p>Don't have an account? <a href="#" id="switchToSignup">Sign Up Here</a></p>
+            </div>
+
+            <form id="signupForm" style="display: none;">
+                <div class="form-group">
+                    <label for="fullname"><i class="fas fa-id-card"></i> Full Name</label>
+                    <input type="text" id="fullname" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="newPassword"><i class="fas fa-lock"></i> Password</label>
+                    <input type="password" id="newPassword" placeholder="Create a strong password" required>
+                </div>
+                <button type="submit" class="btn-login-form">Create Account</button>
+            </form>
+
+            <div class="switch-form" id="switchToLogin" style="display: none;">
+                <p>Already have an account? <a href="#">Login Here</a></p>
+            </div>
+
+            <div class="security-note">
+                <p><i class="fas fa-shield-alt"></i> Your data is protected with bank‑level encryption.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 SecureBank. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Contact Us</a></p>
+            <p class="footer-note">Banking services are subject to terms and conditions. Please read carefully before proceeding.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

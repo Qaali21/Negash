@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - SecureBank</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header class="dashboard-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="image/log.jpg" alt="SecureBank Logo">
+                <h1>SecureBank</h1>
+            </a>
+            <div class="user-info">
+                <div class="avatar">
+                    <img src="image/user-avatar.jpg" alt="User Avatar">
+                </div>
+                <div class="user-text">
+                    <h3>Negash Bekele</h3>
+                    <p>Last login: Today, 10:30 AM</p>
+                </div>
+                <a href="index.html" class="btn-login">Logout</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <ul>
+                <li><a href="#" class="active"><i class="fas fa-home"></i> Dashboard</a></li>
+                <li><a href="#"><i class="fas fa-credit-card"></i> My Accounts</a></li>
+                <li><a href="#"><i class="fas fa-exchange-alt"></i> Transfers</a></li>
+                <li><a href="#"><i class="fas fa-history"></i> Transaction History</a></li>
+                <li><a href="#"><i class="fas fa-chart-pie"></i> Budget & Reports</a></li>
+                <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+                <li><a href="#"><i class="fas fa-question-circle"></i> Help & Support</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <div class="welcome-banner">
+                <h2><i class="fas fa-coins"></i> Your Financial Overview</h2>
+                <p>Here’s everything you need to manage your finances effectively and securely.</p>
+            </div>
+
+            <div class="cards">
+                <div class="card">
+                    <h3><i class="fas fa-wallet"></i> Account Balance</h3>
+                    <p class="balance">129,095,609.75</p>
+                    <p class="account-number">Account: 1000206036722</p>
+                    <p><i class="fas fa-info-circle"></i> Available for withdrawal and transfers.</p>
+                </div>
+
+                <div class="card">
+                    <h3><i class="fas fa-paper-plane"></i> Quick Transfer</h3>
+                    <form class="transfer-form">
+                        <input type="text" placeholder="Recipient Name" required>
+                        <input type="text" placeholder="Account Number" required>
+                        <input type="number" placeholder="Amount ($)" required>
+                        <button type="submit">Send Money</button>
+                    </form>
+                    <p><i class="fas fa-shield-alt"></i> Transfers are secured with 2‑factor authentication.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3><i class="fas fa-list-alt"></i> Recent Transactions</h3>
+                <div class="transaction">
+                    <div>
+                        <div class="transaction-name">School Cost</div>
+                        <div class="transaction-date">Decenbar 15, 2023</div>
+                    </div>
+                    <div class="transaction-amount positive">7815.99</div>
+                </div>
+                <div class="transaction">
+                    <div>
+                        <div class="transaction-name">Salary Deposit</div>
+                        <div class="transaction-date">octobar 14, 2023</div>
+                    </div>
+                    <div class="transaction-amount positive">3,200.00</div>
+                </div>
+                <div class="transaction">
+                    <div>
+                        <div class="transaction-name">Salary</div>
+                        <div class="transaction-date">May 13, 2023</div>
+                    </div>
+                    <div class="transaction-amount positive">186.45</div>
+                </div>
+                <div class="transaction">
+                    <div>
+                        <div class="transaction-name">Credit</div>
+                        <div class="transaction-date">May 12, 2023</div>
+                    </div>
+                    <div class="transaction-amount negative">-200.00</div>
+                </div>
+                <a href="#" style="color: #1e3a8a; display: block; margin-top: 15px; text-align: right;">
+                    <i class="fas fa-arrow-right"></i> View All Transactions
+                </a>
+            </div>
+
+            <div class="chart-container">
+                <h3><i class="fas fa-chart-bar"></i> Monthly Spending Analysis</h3>
+                <canvas id="spendingChart"></canvas>
+                <p style="margin-top: 15px; color: #666; font-size: 0.9rem;">
+                    <i class="fas fa-lightbulb"></i> Tip: You've spent 12% less this month compared to last month.
+                </p>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 SecureBank. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Contact Us</a></p>
+            <p class="footer-note">This is a front‑end simulation. No real transactions are processed.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
